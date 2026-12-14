@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="580" viewBox="0 0 1080 580" font-family="Segoe UI, Arial, sans-serif" fill="#13213C">
+<rect width="1080" height="580" rx="24" fill="#F5F8FF"/>
+<rect x="32" y="32" width="1016" height="196" rx="20" fill="#09172F"/>
+<g transform="translate(76 78)" fill="#78AEFF"><rect y="34" width="14" height="25" rx="5"/><rect x="21" y="18" width="14" height="41" rx="5"/><path d="M42 30Q42 0 72 0Q72 30 42 30"/><rect x="42" y="35" width="14" height="24" rx="5"/></g>
+<text x="165" y="130" font-size="52" font-weight="700" letter-spacing="-2" fill="white">AdGrove</text>
+<text x="76" y="182" font-size="24" fill="white">Know where your next campaign dollar should go.</text>
+<text x="999" y="84" text-anchor="end" fill="#78AEFF" font-size="14" font-weight="600" letter-spacing="2">CAMPAIGN ANALYST</text>
+<g transform="translate(32 260)"><rect width="161" height="112" rx="13" fill="#09172F" stroke="#13213C" stroke-opacity=".12"/><text y="143" font-size="20" font-weight="600">Midnight Navy</text><text y="169" fill="#51627E" font-size="17">#09172F</text></g>
+<g transform="translate(203 260)"><rect width="161" height="112" rx="13" fill="#215FFF" stroke="#13213C" stroke-opacity=".12"/><text y="143" font-size="20" font-weight="600">Electric Blue</text><text y="169" fill="#51627E" font-size="17">#215FFF</text></g>
+<g transform="translate(374 260)"><rect width="161" height="112" rx="13" fill="#13213C" stroke="#13213C" stroke-opacity=".12"/><text y="143" font-size="20" font-weight="600">Ink</text><text y="169" fill="#51627E" font-size="17">#13213C</text></g>
+<g transform="translate(545 260)"><rect width="161" height="112" rx="13" fill="#F5F8FF" stroke="#13213C" stroke-opacity=".12"/><text y="143" font-size="20" font-weight="600">Mist</text><text y="169" fill="#51627E" font-size="17">#F5F8FF</text></g>
+<g transform="translate(716 260)"><rect width="161" height="112" rx="13" fill="#51627E" stroke="#13213C" stroke-opacity=".12"/><text y="143" font-size="20" font-weight="600">Slate</text><text y="169" fill="#51627E" font-size="17">#51627E</text></g>
+<g transform="translate(887 260)"><rect width="161" height="112" rx="13" fill="#FFFFFF" stroke="#13213C" stroke-opacity=".12"/><text y="143" font-size="20" font-weight="600">White</text><text y="169" fill="#51627E" font-size="17">#FFFFFF</text></g>
+<g transform="translate(32 471)"><rect width="245" height="72" rx="15" fill="#E3F6ED"/><circle cx="24" cy="36" r="6" fill="#00664E"/><text x="42" y="43" font-size="19" font-weight="600" fill="#00664E">Fund</text><text x="226" y="42" font-size="15" text-anchor="end" fill="#00664E">#00664E</text></g>
+<g transform="translate(289 471)"><rect width="245" height="72" rx="15" fill="#FFF2E4"/><circle cx="24" cy="36" r="6" fill="#A44914"/><text x="42" y="43" font-size="19" font-weight="600" fill="#A44914">Review</text><text x="226" y="42" font-size="15" text-anchor="end" fill="#A44914">#A44914</text></g>
+<g transform="translate(546 471)"><rect width="245" height="72" rx="15" fill="#FFF0F2"/><circle cx="24" cy="36" r="6" fill="#B32B42"/><text x="42" y="43" font-size="19" font-weight="600" fill="#B32B42">Blocked</text><text x="226" y="42" font-size="15" text-anchor="end" fill="#B32B42">#B32B42</text></g>
+<g transform="translate(803 471)"><rect width="245" height="72" rx="15" fill="#EDF5FF"/><circle cx="24" cy="36" r="6" fill="#1D5796"/><text x="42" y="43" font-size="19" font-weight="600" fill="#1D5796">Scenario</text><text x="226" y="42" font-size="15" text-anchor="end" fill="#1D5796">#1D5796</text></g>
+</svg>
