@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09172F"><meta name="description" content="Know where your next campaign dollar should go.">
+<title>AdGrove · Campaign analyst</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2072%2064%22%20aria-hidden%3D%22true%22%20fill%3D%22%23215FFF%22%3E%3Crect%20y%3D%2234%22%20width%3D%2214%22%20height%3D%2225%22%20rx%3D%225%22%2F%3E%3Crect%20x%3D%2221%22%20y%3D%2218%22%20width%3D%2214%22%20height%3D%2241%22%20rx%3D%225%22%2F%3E%3Cpath%20d%3D%22M42%2030Q42%200%2072%200Q72%2030%2042%2030%22%2F%3E%3Crect%20x%3D%2242%22%20y%3D%2235%22%20width%3D%2214%22%20height%3D%2224%22%20rx%3D%225%22%2F%3E%3C%2Fsvg%3E"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<aside id="sidebar">
+  <div class="sidebar-header">
+    <div class="logo"><span class="mark"></span>AdGrove<button class="plain mobile" data-action="menu" aria-label="Close navigation" data-icon="close"></button></div>
+    <div class="new-chat-bar"><button class="primary" data-action="new" data-icon="plus">New chat</button></div>
+  </div>
+  <button class="nav" data-action="library" data-icon="grid">Campaigns</button>
+  <button class="nav" data-action="data" data-icon="upload">Data sources</button>
+  <button class="nav" data-action="plan" data-icon="chart">Budget planner</button>
+  <button class="nav" data-action="studio" data-icon="layers">Creative studio</button>
+  <button class="nav" data-action="experiments" data-icon="target">Experiments</button>
+  <button class="nav" data-action="audit" data-icon="shield">Evaluation &amp; audit</button>
+  <button class="nav" data-action="reports" data-icon="download">Reports &amp; exports</button>
+  <div class="recent">
+    <span>Recent chats</span>
+    <input id="filter" inert placeholder="Search chats" aria-label="Search chats" aria-controls="history" autocomplete="off">
+    <button class="plain" data-action="search" data-icon="search" aria-label="Search conversations" aria-controls="filter" aria-expanded="false"></button>
+  </div>
+  <div id="history"></div>
+  <button class="local" data-action="settings"><span class="device" data-icon="shield"></span><span><b>About AdGrove</b><small>Privacy and data use</small></span><span data-icon="right"></span></button>
+</aside>
+<div id="shade" data-action="menu"></div>
+<main>
+  <header><button class="plain mobile" data-action="menu" data-icon="menu" aria-label="Open navigation"></button>
+    <div class="crumb">Campaigns<span data-icon="right"></span></div><button id="title" data-action="library"></button>
+    <div class="grow"></div>
+    <button class="pill" data-action="settings" id="mode"></button>
+    <button class="plain" data-icon="panel" data-action="panel" aria-label="Toggle campaign details" title="Campaign details"></button>
+  </header>
+  <div class="layout">
+    <section id="conversation">
+      <div id="scroll"><div id="messages" aria-live="polite"></div></div>
+      <footer>
+        <div id="suggestions"></div>
+        <form id="composer">
+          <textarea id="question" rows="1" maxlength="900" placeholder="Ask about this campaign…" aria-label="Message AdGrove"></textarea>
+          <div class="toolbar">
+            <button type="button" class="plain" title="Upload campaign" aria-label="Upload campaign" data-action="upload" data-icon="plus"></button>
+            <button type="button" id="context" data-action="library"></button>
+            <div class="grow"></div>
+            <button class="send" type="submit" aria-label="Send message" data-icon="send"></button>
+          </div>
+        </form>
+        <div id="privacy"></div>
+      </footer>
+    </section>
+    <aside id="inspector"></aside>
+  </div>
+</main>
+<dialog id="modal"><div class="dhead"><h2 id="modalTitle"></h2><button class="plain" data-action="close" data-icon="close" aria-label="Close"></button></div><section id="modalBody"></section></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
